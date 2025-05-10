@@ -1,0 +1,4 @@
+#Igonoring path 
+/dataset
+*.zip
+/examples/Offline/misc/*
